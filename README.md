@@ -1,3 +1,3 @@
 ### Hi there 👋
 
-![](./profile-summary-card-output/calm/0-profile-details.svg)
+![](./profile-summary-card-output/nord_bright/0-profile-details.svg)

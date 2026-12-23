@@ -1,3 +1,3 @@
 ### Hi there 👋
 
-[![](https://githubusercontent.com)](https://github.com)
+![](./profile-summary-card-output/solarized/0-profile-details.svg)
